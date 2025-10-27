@@ -1,0 +1,50 @@
+.container {
+  padding-top: 12px;
+}
+
+.actions {
+  position: fixed;
+  right: 24px;
+  bottom: 24px;
+  display: flex;
+  gap: 8px;
+  justify-content: flex-end;
+  margin: 0;
+  width: auto;
+  z-index: 10;
+}
+
+.resume-wrap {
+  display: flex;
+  justify-content: center; /* 基于中线居中 */
+}
+
+/* 将实际的简历容器整体向右平移一点 */
+.resume-wrap .resume {
+  transform: translateX(8vw);
+}
+
+@media (max-width: 768px) {
+  .resume-wrap .resume {
+    transform: none; /* 移动端不右移，避免溢出 */
+  }
+}
+
+@media print {
+  .resume-wrap .resume {
+    transform: none; /* 打印时不偏移，严格对齐 A4 页 */
+  }
+}
+
+.btn {
+  background: var(--primary);
+  color: #fff;
+  border: none;
+  padding: 8px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.btn:hover {
+  filter: brightness(0.95);
+}

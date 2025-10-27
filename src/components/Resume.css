@@ -1,0 +1,136 @@
+:root {
+  --text: #111827;
+  --muted: #6b7280;
+  --primary: #0ea5e9;
+  --border: #e5e7eb;
+}
+
+* {
+  -webkit-print-color-adjust: exact;
+  print-color-adjust: exact;
+}
+
+body {
+  background: #f5f7fb;
+}
+
+.resume {
+  width: 210mm;
+  min-height: 297mm;
+  margin: 12mm auto;
+  background: white;
+  padding: 14mm;
+  color: var(--text);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", Arial, sans-serif;
+}
+
+.resume-header {
+  border-bottom: 2px solid var(--border);
+  padding-bottom: 8px;
+  margin-bottom: 12px;
+}
+
+.name {
+  font-size: 28px;
+  line-height: 34px;
+  margin: 0;
+}
+
+.subtitle {
+  color: var(--primary);
+  font-weight: 600;
+  margin-top: 4px;
+}
+
+.contact {
+  margin-top: 6px;
+  color: var(--muted);
+  font-size: 14px;
+}
+
+.section {
+  margin-top: 14px;
+}
+
+.section-title {
+  font-size: 18px;
+  font-weight: 700;
+  margin: 0 0 10px 0;
+  color: var(--text);
+  letter-spacing: 0.2px;
+}
+
+.paragraph {
+  margin: 0;
+  line-height: 1.6;
+}
+
+.item {
+  margin-bottom: 10px;
+}
+
+.item-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 8px;
+}
+
+.item-header .left {
+  font-size: 15px;
+}
+
+.item-header .right {
+  color: var(--muted);
+  font-size: 13px;
+}
+
+.bullets {
+  margin: 6px 0 0 0;
+  padding-left: 18px;
+}
+
+.bullets li {
+  margin: 4px 0;
+}
+
+.tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  padding: 0;
+  margin: 0;
+  list-style: none;
+}
+
+.tag {
+  font-size: 12px;
+  border: 1px solid var(--border);
+  padding: 3px 8px;
+  border-radius: 999px;
+  background: #f9fafb;
+}
+
+.link {
+  margin-left: 6px;
+  font-size: 13px;
+  color: var(--primary);
+  text-decoration: none;
+}
+
+.muted { color: var(--muted); }
+
+@page {
+  size: A4;
+  margin: 12mm;
+}
+
+@media print {
+  body { background: white; }
+  .resume {
+    margin: 0;
+    box-shadow: none;
+  }
+  .no-print { display: none !important; }
+}
